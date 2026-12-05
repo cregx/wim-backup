@@ -10,6 +10,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/cregx/wim-backup)](https://github.com/cregx/wim-backup/stargazers)
 [![Github All Releases](https://img.shields.io/github/downloads/cregx/wim-backup/total.svg)](https://github.com/cregx/wim-backup/releases)
 
+## What is it for?
 The UI application "WIM-Backup" offers the possibility to create offline backups of Windows partitions (e.g. hard disk C:) in a WinPE environment. The Windows Imaging Format (WIM) is used for this purpose.
 
 <p align="center" width="100%">
